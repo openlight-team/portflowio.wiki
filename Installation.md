@@ -4,7 +4,7 @@ You're at the right place :)
 ***
 ## Configuration
 Extract all files to your folder or website's root.<br>
-Go to config.php and enter all the information we need.<br>
+Go to config.php and enter all the information we need. **Don't forget to create a database for it**<br>
 ![Code example](https://i.imgur.com/dRmFCFV.png)
 ***
 ## Admin
