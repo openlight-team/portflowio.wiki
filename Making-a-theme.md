@@ -29,7 +29,7 @@ Our code should look like that :<br>
 They should appear multiple times
 
 ### 1. Meta tags
-Just add these tags at their place : `<?php echo $website_name; ?>`, `<?php echo $website_icon; ?>` and `<?php echo $website_description; ?>`<br>
+Just add these tags at their place : `<?php echo $website_name; ?>`, `<?php echo $website_icon; ?>`, `<?php echo $website_color; ?>` and `<?php echo $website_description; ?>`<br>
 ![code](https://i.imgur.com/odMZyUc.png)
 
 ### 2. Anywhere else
