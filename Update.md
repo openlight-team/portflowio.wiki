@@ -1,4 +1,4 @@
-**So you wanna update your 1.02 version up to 1.04, huh ?**<br>
+**So you want to get latest Portflowio, huh ?**<br>
 Great! Let's see how to!
 ***
 ## Updating
